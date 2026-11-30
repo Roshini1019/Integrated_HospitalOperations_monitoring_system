@@ -115,18 +115,7 @@ npm run dev
 
 Open `http://localhost:5173` in your browser.
 
----
 
-## Demo Staff Login Credentials
-
-| Role | Staff ID | Password |
-| :--- | :--- | :--- |
-| **Receptionist** | `STAFF-03` (or `RECP-01`) | `reception123` (or `password123`) |
-| **Nurse** | `STAFF-02` (or `NURSE-01`) | `nurse123` (or `password123`) |
-| **Doctor** | `DR-01`, `DR-03`, `DR-04`, `DR-05`, `DR-06`, `DR-15` | `password123` |
-| **Admin** | `STAFF-01` | `admin123` |
-
----
 
 ## Main API Endpoints
 
