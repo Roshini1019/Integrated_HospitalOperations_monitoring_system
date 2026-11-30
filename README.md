@@ -137,3 +137,18 @@ Open `http://localhost:5173` in your browser.
 - `PUT /api/appointments/:booking_id/vitals` — Record/update patient vitals (`weight`, `height`, `bp`, `spo2`, `temperature`)
 - `POST /api/login` — Authenticate staff/doctor login and issue JWT
 - `GET /api/beds` / `PUT /api/beds/:id` — View and update bed status
+
+
+<img width="1885" height="1027" alt="Screenshot 2026-11-30 152546" src="https://github.com/user-attachments/assets/8e1a0795-5b67-4fcb-911a-138013efa448" />
+
+<img width="1887" height="1027" alt="Screenshot 2026-11-30 152650" src="https://github.com/user-attachments/assets/bdaf674d-3d61-496e-ad94-96c9ca94409c" />
+
+<img width="1868" height="1023" alt="Screenshot 2026-11-30 152757" src="https://github.com/user-attachments/assets/671aa141-09d8-4794-bc8d-1e37bb949b4e" />
+
+<img width="1881" height="1022" alt="Screenshot 2026-11-30 152833" src="https://github.com/user-attachments/assets/77d830bf-3293-4a33-a0ac-bca6d096d46b" />
+
+<img width="1887" height="1027" alt="Screenshot 2026-11-30 152859" src="https://github.com/user-attachments/assets/88d149a4-5e57-436f-a3a0-8c30515ec04a" />
+
+<img width="1882" height="1031" alt="Screenshot 2026-11-30 152922" src="https://github.com/user-attachments/assets/59a93b5f-c571-4836-9a12-7fe23738d856" />
+
+<img width="1897" height="1037" alt="Screenshot 2026-11-30 153124" src="https://github.com/user-attachments/assets/4f0c4c9e-feec-4f1a-be72-d36fa89c96d1" />
