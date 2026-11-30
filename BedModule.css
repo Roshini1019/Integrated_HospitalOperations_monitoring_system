@@ -1,0 +1,185 @@
+.bed-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.bed-main-content {
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.bed-tabs {
+  display: flex;
+  border-bottom: 1px solid var(--border-color);
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+.bed-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.bed-card {
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background-color: var(--surface);
+  transition: var(--transition);
+  position: relative;
+}
+
+.bed-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.bed-icon {
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border-radius: 50%;
+}
+
+.bed-card.available {
+  border-color: var(--success-light);
+}
+.bed-card.available .bed-icon {
+  background-color: var(--success-light);
+  color: var(--success);
+}
+
+.bed-card.occupied {
+  border-color: var(--danger-light);
+}
+.bed-card.occupied .bed-icon {
+  background-color: var(--danger-light);
+  color: var(--danger);
+}
+
+.bed-card.cleaning {
+  border-color: var(--warning-light);
+}
+.bed-card.cleaning .bed-icon {
+  background-color: var(--warning-light);
+  color: var(--warning);
+}
+
+.bed-details {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+}
+
+.bed-id {
+  font-weight: 700;
+  font-size: 1.125rem;
+  color: var(--text-primary);
+}
+
+.bed-patient {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.bed-status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.bed-status-badge.available {
+  background-color: var(--success-light);
+  color: var(--success);
+}
+
+.bed-status-badge.occupied {
+  background-color: var(--danger-light);
+  color: var(--danger);
+}
+
+.bed-status-badge.cleaning {
+  background-color: var(--warning-light);
+  color: var(--warning);
+}
+
+/* Modal Styles */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background-color: var(--surface);
+  padding: 2rem;
+  border-radius: var(--radius-xl);
+  width: 90%;
+  max-width: 400px;
+  box-shadow: var(--shadow-lg);
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.modal-header h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.btn-icon {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--text-secondary);
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.form-control {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.mb-3 { margin-bottom: 1rem; }
+.mt-4 { margin-top: 1.5rem; }
+.mr-2 { margin-right: 0.5rem; }
+
+.modal-footer {
+  display: flex;
+  justify-content: flex-end;
+}

@@ -1,0 +1,63 @@
+.staff-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.staff-table-container {
+  padding: 1.5rem;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border-color);
+  background: var(--surface);
+}
+
+.staff-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.staff-table th {
+  text-align: left;
+  padding: 1rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+  font-size: 0.875rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.staff-table td {
+  padding: 1rem;
+  border-bottom: 1px solid var(--border-color);
+  color: var(--text-primary);
+  font-size: 0.95rem;
+}
+
+.staff-table tr:last-child td {
+  border-bottom: none;
+}
+
+.staff-id {
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.staff-name {
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.status-badge.on-duty {
+  background-color: var(--success-light);
+  color: var(--success);
+}
+
+.status-badge.off-duty {
+  background-color: var(--border-color);
+  color: var(--text-secondary);
+}
+
+.status-badge.in-surgery {
+  background-color: var(--warning-light);
+  color: var(--warning);
+}
